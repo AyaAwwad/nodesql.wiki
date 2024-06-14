@@ -37,4 +37,9 @@ the provided code offers a secure, flexible, and maintainable approach to authen
 
 ![adm2](https://github.com/AyaAwwad/nodesql/assets/145589225/367172b3-fd08-4296-b219-c140df4e6c1c)
 
+### and we been carefull to seperate the application code into multi folders according to the characteristics ao it will be easier to maintain and more flixable .
+
+![33](https://github.com/AyaAwwad/nodesql/assets/145589225/2d38f3ea-0050-42fa-9e50-97f2aa505df5)
+![44](https://github.com/AyaAwwad/nodesql/assets/145589225/931c2f01-de06-42b9-95d6-54dd094a3a56)
+
 
