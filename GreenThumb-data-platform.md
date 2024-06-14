@@ -32,5 +32,9 @@ the provided code offers a secure, flexible, and maintainable approach to authen
 ![rrr](https://github.com/AyaAwwad/nodesql/assets/145589225/04304b2e-05bc-4612-b036-5ddc6e59bb0d)
 
 ![tttttt](https://github.com/AyaAwwad/nodesql/assets/145589225/3cefac45-5511-475d-b2ad-7543e2ec273f)
+### another example --> Admain Only can delete User By Id 
+![adm](https://github.com/AyaAwwad/nodesql/assets/145589225/61e5f0d3-520b-4faa-a3c4-840016d293af)
+
+![adm2](https://github.com/AyaAwwad/nodesql/assets/145589225/367172b3-fd08-4296-b219-c140df4e6c1c)
 
 
