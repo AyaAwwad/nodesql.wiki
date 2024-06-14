@@ -27,5 +27,7 @@ The Resource class is a part of the models in a app.js application that interact
 The Volunteer class, located in the models directory of a app.js application, provides structured methods for interacting with the volunteers table in a MySQL database. This class implements CRUD  operations using the database connection (db) to manage volunteer data, allowing for efficient and organized handling of volunteer-related information within the application.
 
 ##  **3.Controllers**
-### *** gardenController.js**
+ ### * gardenController
 The gardenController is a controller module in a app.js application that provides a set of methods for handling HTTP requests related to garden resources. These methods utilize the Garden model to interact with the underlying database, performing CRUD  operations. The controller also incorporates input validation using the Joi library to ensure data integrity before interacting with the database.
+### * cropPlanController.js
+The cropPlanController is a controller module in a app.js application designed to handle HTTP requests related to crop plan resources. This controller interfaces with the CropPlan model to perform CRUD  operations on crop plan data stored in a database. The module also incorporates input validation using the Joi library to ensure data integrity and consistency before it is processed by the database.
