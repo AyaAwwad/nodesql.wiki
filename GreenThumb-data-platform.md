@@ -46,6 +46,9 @@ the provided code offers a secure, flexible, and maintainable approach to authen
 ![table](https://github.com/AyaAwwad/nodesql/assets/145589225/820c7e6f-afbc-4fd6-ab9a-279f425b79d1)
 
 ## Technical Details:
+### architecture use:
+We Use MVC (Model-View-Controller), architecture is preferred in projects because it offers a clear separation of concerns, making code more maintainable and scalable. This structure allows parallel development, where different teams can work on models, views, and controllers simultaneously, speeding up the process. Additionally, it enhances reusability and testing, ensuring a more reliable and efficient development workflow. Overall, MVC promotes organized and structured code, making it easier to manage and expand applications.
+
 ### Framework: Nodejs
 The application is built using Nodejs as its runtime environment, providing a solid and scalable framework for server-side software development. Furthermore, a number of libraries improve the codebase's effectiveness and functionality:
 * ### Express:
