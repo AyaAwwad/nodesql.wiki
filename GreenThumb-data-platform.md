@@ -29,24 +29,8 @@ the provided code offers a secure, flexible, and maintainable approach to authen
 
 ### an example from the code to show how we used the roles
 
-`(routes/resouceRoutes)'
+![rrr](https://github.com/AyaAwwad/nodesql/assets/145589225/04304b2e-05bc-4612-b036-5ddc6e59bb0d)
 
-const { authenticateToken, authenticateAdmin } = require('../middlewares/auth');
-router.post("/",authenticateAdmin, gardenController.createGarden);
-(middlewares/auth.js)
-
-const authenticateAdmin = (req, res, next) => {
-
-    authenticateToken(req, res, () => {
-        if (req.user.role !== 'admin') {
-            return res.status(403).json({ message: "Access denied: Admins only" });
-        }
-        next();
-    });
-};
-module.exports = {
-    authenticateToken,
-    authenticateAdmin
-};`
+![tttttt](https://github.com/AyaAwwad/nodesql/assets/145589225/3cefac45-5511-475d-b2ad-7543e2ec273f)
 
 
