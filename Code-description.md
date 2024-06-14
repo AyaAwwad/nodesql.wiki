@@ -9,18 +9,18 @@
 The adminCheck middleware ensures that only users with admin privileges can access certain routes or perform specific actions. It extracts the JWT token from the request header, verifies its validity, and checks if the user's role is 'admin'. If the user is not an admin or if the token is invalid, it returns an appropriate error response
 * ### auth.js
 This module provides middleware functions for authenticating JWT tokens and verifying admin privileges,This middleware verifies the JWT token provided in the request header and attaches the decoded user information to the request object.
-    **Description:** 
+Description: 
 Verifies the JWT token and attaches user information to the request object.
-   ** Usage:** 
+Usage: 
 Apply this middleware to routes that require authentication.
-    **Errors:** 
+Errors: 
 Returns 401 if no token is provided or 403 if the token is invalid.
-    **Environment:**
+Environment:
  Requires JWT_SECRET_KEY to be set in the environment variables.
 
 
 ## **2. models**
-* ### Users.js
+
 
 * ### Garden.js
 This code defines a Garden class that interacts with a MySQL database to perform CRUD (Create, Read, Update, Delete) operations on the gardens table. It uses a database connection (db) to execute SQL queries and handle the results or errors through callbacks.
@@ -60,6 +60,7 @@ his module defines routes for managing crop plans through a RESTful API. It allo
 * ### guideRoutes.js
 his module defines routes for managing guide through a RESTful API. It allows for retrieving, creating, updating, and deleting guide,The API provides basic CRUD operations for managing guide  data with proper validation and authentication handled by the guideController.
 * ### auth.js
+This module defines routes for user registration, login, and management functionalities such as getting all users, getting a user by ID, and deleting a user. Authentication and authorization are implemented using JSON Web Tokens (JWT), and certain routes are restricted to admin users only.
 * ### localPartnershipRoutes.js
 his module defines routes for managing local Partner ship through a RESTful API. It allows for retrieving, creating, updating, and deleting local Partner ship,The API provides basic CRUD operations for managing guide  data with proper validation and authentication handled by the localPartnershipController.
 * ### resourceRoutes.js
@@ -72,8 +73,17 @@ his module defines routes for managing Volunteer through a RESTful API. It allow
 * ### weather.js
 Note:For External API 
 his module defines routes for managing weather through a RESTful API.
-## **5.services**
-
+## **5.services** 
+Note -> This For External APIs
+* ### geoService.js
+This module provides a function to retrieve latitude and longitude coordinates for a given location using the OpenCage Geocoding API.
+The getCoordinates function fetches the latitude and longitude coordinates for a specified location by making a request to the OpenCage Geocoding API.
+* ### soilService.js
+his module provides a function to fetch soil analysis data for a specific location using the ISRIC SoilGrids API.
+The getSoilAnalysisData function retrieves soil analysis data for a given latitude and longitude coordinates by making a request to the ISRIC SoilGrids API.
+* ### weatherService.js
+This module provides a function to fetch weather data for a specific location using the OpenWeatherMap API.
+The getWeatherData function retrieves current weather data for a given location by making a request to the OpenWeatherMap API.
 ## **6.Other files**
 * ### database.js
 This module exports a MySQL connection object configured to connect to the 'gardeen' database on the localhost server with the provided credentials. This connection can be used throughout the application to interact with the database.
