@@ -62,3 +62,11 @@ his module defines routes for managing Volunteer through a RESTful API. It allow
 * ### weather.js
 Note:For External API 
 his module defines routes for managing weather through a RESTful API.
+## **5.services**
+
+## **6.Other files**
+* ### database.js
+This module exports a MySQL connection object configured to connect to the 'gardeen' database on the localhost server with the provided credentials. This connection can be used throughout the application to interact with the database.
+* ### app.js
+Overall, this code sets up an Express server with middleware, routes, database connection, and a route handler for making external API requests. It provides a foundation for building a web application with RESTful API endpoints.
+
