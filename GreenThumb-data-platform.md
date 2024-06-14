@@ -24,3 +24,7 @@ We Use Two Link For This feature [First Link ](https://opencagedata.com/dashboar
 how we handle if a non registed user is trying to access one of our functions:
 ![cc](https://github.com/AyaAwwad/nodesql/assets/145589225/3172fbde-698d-40f9-ad26-fab8dd9c14ad)
 
+the provided code offers a secure, flexible, and maintainable approach to authentication within an application. By leveraging JWTs, middleware architecture, environment variables, token expiry, and error handling mechanisms, developers can implement robust authentication solutions that meet modern security standards and best practices.
+
+**an example from the code to show how we used the roles
+`router.post("/",authenticateAdmin, gardenController.createGarden);`
