@@ -10,6 +10,8 @@
 * ### verifyToken.js
 
 ## **2. models**
+* ### Users.js
+
 * ### Garden.js
 This code defines a Garden class that interacts with a MySQL database to perform CRUD (Create, Read, Update, Delete) operations on the gardens table. It uses a database connection (db) to execute SQL queries and handle the results or errors through callbacks.
 * ### CropPlan.js
@@ -18,7 +20,8 @@ The CropPlan class is part of the models in a app.js application designed to int
 The Guide model is part of the models in a app.js application that interacts with a MySQL database. This model provides a set of methods to perform CRUD (Create, Read, Update, Delete) operations on the guides table. The model utilizes a database connection  to execute SQL queries and manage the results or errors through callback functions.
 * ### LocalPartner.js
 
-***
-
 The LocalPartner model is part of the models in a app.js application that interacts with a MySQL database. This model provides a set of methods to perform CRUD (Create, Read, Update, Delete) operations on the guides table. The model utilizes a database connection  to execute SQL queries and manage the results or errors through callback functions.
-* 
+* ### Resourse.js
+The Resource class is a part of the models in a app.js application that interacts with a MySQL database. This model provides structured methods for performing CRUD (Create, Read, Update, Delete) operations on the resource table. By using a database connection (db), it executes SQL queries and manages the results or errors via callback functions, facilitating efficient data management within the application
+* ### Volunteer .js
+The Volunteer class, located in the models directory of a app.js application, provides structured methods for interacting with the volunteers table in a MySQL database. This class implements CRUD (Create, Read, Update, Delete) operations using the database connection (db) to manage volunteer data, allowing for efficient and organized handling of volunteer-related information within the application.
