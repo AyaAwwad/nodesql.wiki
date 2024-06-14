@@ -13,9 +13,11 @@ If the role is Admain then he is able to reach these CURD operations:
 if the admin logged in: He can do(Create /Update /delete/Get all / Get by Id) for all the features mentioned before besides these features .
 If the user is the one who logs in, He can do (Get all / Get by Id) For All features.
 
-the weather : [the website we used for the Weather external API](https://openweathermap.org/)   we enter the city name in postman code as an input and we get the weather and also some information on the postman as an output
-the Soil: We Use Two Link For This feature [First Link ](https://opencagedata.com/dashboard ) [Second Link ](https://rest.isric.org/soilgrids/v2.0/docs), we enter the city name in postman code as an input and we get the Soil Type and also some information on the postman as an output.
-**important note:** to have access to any of these features you have to sign in first the enter the authontication code .
+### **the weather** : [the website we used for the Weather external API](https://openweathermap.org/)   we enter the city name in postman code as an input and we get the weather and also some information on the postman as an output
+
+### **the Soil:** We Use Two Link For This feature [First Link ](https://opencagedata.com/dashboard ) [Second Link ](https://rest.isric.org/soilgrids/v2.0/docs), we enter the city name in postman code as an input and we get the Soil Type and also some information on the postman as an output.
+
+### **important note:** to have access to any of these features you have to sign in first the enter the authontication code .
 how we handle if a non registed user is trying to access one of our functions:
 ![cc](https://github.com/AyaAwwad/nodesql/assets/145589225/3172fbde-698d-40f9-ad26-fab8dd9c14ad)
 
