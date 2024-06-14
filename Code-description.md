@@ -25,4 +25,4 @@ The LocalPartner model is part of the models in a app.js application that intera
 The Resource class is a part of the models in a app.js application that interacts with a MySQL database. This model provides structured methods for performing CRUD (Create, Read, Update, Delete) operations on the resource table. By using a database connection (db), it executes SQL queries and manages the results or errors via callback functions, facilitating efficient data management within the application
 * ### Volunteer .js
 The Volunteer class, located in the models directory of a app.js application, provides structured methods for interacting with the volunteers table in a MySQL database. This class implements CRUD (Create, Read, Update, Delete) operations using the database connection (db) to manage volunteer data, allowing for efficient and organized handling of volunteer-related information within the application.
-## *** 3.Controllers**
+**##  3.Controllers**
