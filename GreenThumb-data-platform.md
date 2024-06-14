@@ -17,7 +17,7 @@ If the user is the one who logs in, He can do (Get all / Get by Id) For All feat
  [the website we used for the Weather external API](https://openweathermap.org/)   we enter the city name in postman code as an input and we get the weather and also some information on the postman as an output
 
 ### **the Soil:** 
-We Use Two Link For This feature [First Link ](https://opencagedata.com/dashboard )  [Second Link ](https://rest.isric.org/soilgrids/v2.0/docs) , we enter the city name in postman code as an input and we get the Soil Type and also some information on the postman as an output.
+We Use Two Link For This feature [First Link ](https://opencagedata.com/dashboard )  [Second Link](https://rest.isric.org/soilgrids/v2.0/docs) , we enter the city name in postman code as an input and we get the Soil Type and also some information on the postman as an output.
 
 ### **important note:**
  to have access to any of these features you have to sign in first the enter the authontication code .
