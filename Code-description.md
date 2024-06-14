@@ -41,3 +41,24 @@ The resourceController is a controller module in a app.js application designed t
 * ### VolunteerController.js
 The VolunteerController is a controller module in a app.js application designed to handle HTTP requests related to guide resources. This controller interacts with the Guide model to perform CRUD operations on guide data stored in a database. The module also utilizes the Joi library for input validation to ensure the data integrity and consistency before processing the database operations.
 
+##  **4.routes**
+Each route is implemented using Express's router functionality and is responsible for handling specific HTTP requests. Additionally, error handling is implemented using asyncHandler to catch and handle asynchronous errors properly.
+* ### gardens.js
+This module defines gardens routes for managing gardens through a RESTful API. It includes functionalities for retrieving, creating, updating, and deleting garden entries,The API provides basic CRUD operations for managing garden data with proper validation and authentication handled by the gardenController..or detailed implementation and usage instructions, please refer to the code documentation and controller functionalities
+* ### cropPlanRoutes.js
+his module defines routes for managing crop plans through a RESTful API. It allows for retrieving, creating, updating, and deleting crop plans,The API provides basic CRUD operations for managing crop plans data with proper validation and authentication handled by the cropPlanController.
+* ### guideRoutes.js
+his module defines routes for managing guide through a RESTful API. It allows for retrieving, creating, updating, and deleting guide,The API provides basic CRUD operations for managing guide  data with proper validation and authentication handled by the guideController.
+* ### auth.js
+* ### localPartnershipRoutes.js
+his module defines routes for managing local Partner ship through a RESTful API. It allows for retrieving, creating, updating, and deleting local Partner ship,The API provides basic CRUD operations for managing guide  data with proper validation and authentication handled by the localPartnershipController.
+* ### resourceRoutes.js
+his module defines routes for managing resource through a RESTful API. It allows for retrieving, creating, updating, and deleting resource,The API provides basic CRUD operations for managing guide  data with proper validation and authentication handled by the resourceController.
+* ### soil.js
+Note:For External API 
+his module defines routes for managing soil through a RESTful API. It allows for retrieving, creating, updating, and deleting soil.
+* ### VolunteerRoutes.js
+his module defines routes for managing Volunteer through a RESTful API. It allows for retrieving, creating, updating, and deleting Volunteer,The API provides basic CRUD operations for managing guide  data with proper validation and authentication handled by the VolunteerController.
+* ### weather.js
+Note:For External API 
+his module defines routes for managing weather through a RESTful API.
