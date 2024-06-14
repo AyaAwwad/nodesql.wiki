@@ -49,4 +49,25 @@ the provided code offers a secure, flexible, and maintainable approach to authen
 ### Framework: Nodejs
 The application is built using Nodejs as its runtime environment, providing a solid and scalable framework for server-side software development. Furthermore, a number of libraries improve the codebase's effectiveness and functionality:
 * ### Express:
+A web application framework for Nodejs that simplifies the process of building robust and scalable APIs.
+* ### Joi:
+A powerful validation library for JavaScript that ensures the integrity of data by validating input against predefined rules.
+* ### Nodemon:
+A utility that monitors for changes in the codebase and automatically restarts the server, streamlining the development process.
+### Database:Mysql
+The application stores its data in a MySQL database. MySQL is a relational database management system known for its reliability, performance, and robust features. Unlike NoSQL databases, MySQL follows a structured, tabular format, making it suitable for managing structured data with defined schemas.
+### APIs: REST API.
+The application's APls are designed in accordance with the Representational State Transfer (REST) principles. A standardized method of communication between various software systems is offered via RESTful APIs. Stateless client-server communication is emphasized in this architecture, which improves scalability and maintainability.
+### External API
+the application integrates external APl, Open Library Search API for The user searches for a book based on their skill, and they are provided with suggestions for books that discuss it.
+### API Documentation
+We Use tool Postman  
+
+### Verstion Control: Git
+Git is utilized as the version control system for the project. It enables effective tracking of changes made to the source code over time, streamlining collaboration among developers.Git is utilized as the version control system for the project. It enables effective tracking of changes made to the source code over time, streamlining collaboration among developers.
+### Collaboration Tools: Github
+GitHub serves as the collaboration platform for the development team. It leverages the Git version control system and provides additional features such as issue tracking, project management, and pull requests. GitHub enhances team coordination, allowing developers to work collaboratively, review code changes, and manage the project's lifecycle effectively.
+
+
+
 
