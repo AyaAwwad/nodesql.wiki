@@ -6,8 +6,18 @@
 
 ##  **1. Middlewires**
 * ### adminCheck.js
+The adminCheck middleware ensures that only users with admin privileges can access certain routes or perform specific actions. It extracts the JWT token from the request header, verifies its validity, and checks if the user's role is 'admin'. If the user is not an admin or if the token is invalid, it returns an appropriate error response
 * ### auth.js
-* ### verifyToken.js
+This module provides middleware functions for authenticating JWT tokens and verifying admin privileges,This middleware verifies the JWT token provided in the request header and attaches the decoded user information to the request object.
+    **Description:** 
+Verifies the JWT token and attaches user information to the request object.
+   ** Usage:** 
+Apply this middleware to routes that require authentication.
+    **Errors:** 
+Returns 401 if no token is provided or 403 if the token is invalid.
+    **Environment:**
+ Requires JWT_SECRET_KEY to be set in the environment variables.
+
 
 ## **2. models**
 * ### Users.js
