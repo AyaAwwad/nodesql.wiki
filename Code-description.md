@@ -20,11 +20,12 @@ The CropPlan class is part of the models in a app.js application designed to int
 The Guide model is part of the models in a app.js application that interacts with a MySQL database. This model provides a set of methods to perform CRUD (Create, Read, Update, Delete) operations on the guides table. The model utilizes a database connection  to execute SQL queries and manage the results or errors through callback functions.
 * ### LocalPartner.js
 
-The LocalPartner model is part of the models in a app.js application that interacts with a MySQL database. This model provides a set of methods to perform CRUD (Create, Read, Update, Delete) operations on the guides table. The model utilizes a database connection  to execute SQL queries and manage the results or errors through callback functions.
+The LocalPartner model is part of the models in a app.js application that interacts with a MySQL database. This model provides a set of methods to perform CRUD  operations on the guides table. The model utilizes a database connection  to execute SQL queries and manage the results or errors through callback functions.
 * ### Resourse.js
-The Resource class is a part of the models in a app.js application that interacts with a MySQL database. This model provides structured methods for performing CRUD (Create, Read, Update, Delete) operations on the resource table. By using a database connection (db), it executes SQL queries and manages the results or errors via callback functions, facilitating efficient data management within the application
+The Resource class is a part of the models in a app.js application that interacts with a MySQL database. This model provides structured methods for performing CRUD operations on the resource table. By using a database connection (db), it executes SQL queries and manages the results or errors via callback functions, facilitating efficient data management within the application
 * ### Volunteer .js
-The Volunteer class, located in the models directory of a app.js application, provides structured methods for interacting with the volunteers table in a MySQL database. This class implements CRUD (Create, Read, Update, Delete) operations using the database connection (db) to manage volunteer data, allowing for efficient and organized handling of volunteer-related information within the application.
+The Volunteer class, located in the models directory of a app.js application, provides structured methods for interacting with the volunteers table in a MySQL database. This class implements CRUD  operations using the database connection (db) to manage volunteer data, allowing for efficient and organized handling of volunteer-related information within the application.
 
 ##  **3.Controllers**
-### **gardenController**
+### *** gardenController.js**
+The gardenController is a controller module in a app.js application that provides a set of methods for handling HTTP requests related to garden resources. These methods utilize the Garden model to interact with the underlying database, performing CRUD  operations. The controller also incorporates input validation using the Joi library to ensure data integrity before interacting with the database.
