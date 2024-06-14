@@ -40,3 +40,13 @@ the provided code offers a secure, flexible, and maintainable approach to authen
 ### and we been carefull to seperate the application code into multi folders according to the characteristics ao it will be easier to maintain and more flixable .
 
 ![eeeeeeeeeeee](https://github.com/AyaAwwad/nodesql/assets/145589225/36dd9fe8-29b9-4895-a87a-299917a02f46)
+
+### The Table On Database
+
+![table](https://github.com/AyaAwwad/nodesql/assets/145589225/820c7e6f-afbc-4fd6-ab9a-279f425b79d1)
+
+## Technical Details:
+### Framework: Nodejs
+The application is built using Nodejs as its runtime environment, providing a solid and scalable framework for server-side software development. Furthermore, a number of libraries improve the codebase's effectiveness and functionality:
+* ### Express:
+
